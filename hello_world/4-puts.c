@@ -1,5 +1,9 @@
 #include <stdio.h>
-/*print a stntence with escape charachter qouteation mark*/
+/**
+ * main- print a stntence with escape charachter qouteation mark
+ *
+ * Return: zero if succed
+ */
 int main(void)
 {
 	puts("\"Programming is like building a multilingual puzzle");
