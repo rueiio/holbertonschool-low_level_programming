@@ -2,7 +2,7 @@
 /**
  * main - print the alphabit
  *
- * Return: 0 when success success
+ * Return: 0 when success :)
  */
 int main(void)
 {
@@ -16,3 +16,4 @@ int main(void)
 	}
 	putchar(new);
 	return (0);
+}
